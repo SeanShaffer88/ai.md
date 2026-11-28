@@ -51,6 +51,18 @@
 
 **📝 A full rich-text editor that speaks Feishu (Lark) DocxXML.** Notes are saved in the DocxXML format used by Feishu (Lark) Docs, so copy-paste, import and export keep their structure. Headings, to-dos, tables, columns, callouts, code, math, images and attachments — the blocks you reach for when writing documents are all there.
 
+## Search the catalog from the terminal
+
+From a source checkout, run this with Python 3:
+
+    python scripts/catalog_search.py "code review" --kind prompt --limit 5
+
+The command returns JSON with matching entries, recorded permission and license
+details, and the next offset if more matches remain. Run with --help for filters.
+It reads only the bundled catalog, not your notes or custom catalog, and does not
+open links, run included commands, or connect to servers. Installation, configuration,
+and prompt text are not included in the search output.
+
 ## Download
 
 <p align="center">
